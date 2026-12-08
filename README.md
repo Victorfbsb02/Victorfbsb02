@@ -1,45 +1,46 @@
-Hi, I’m Victor Fernandes Costa
+# Hi, I'm Victor Fernandes Costa
 
-Data Science Student | IT Infrastructure | Software Development
+**Data Science Student | IT Infrastructure | Software Development**
 
 📍 Brasília, Brazil · Open to international opportunities
 
-I’m completing my degree in Data Science in December 2026. I’m passionate about technology and developing practical solutions for real business challenges.
+I'm completing my degree in Data Science in December 2026. I'm interested in developing practical technology solutions for real business challenges.
 
 My hands-on experience includes technical support and digital operations in a family-owned hospitality business.
 
-Technical Background
+## Technical Background
 
-Area	Technologies
-Software Development	Python, Django, SQLite
-Data & Business Intelligence	Power BI, Excel, Python
-IT Infrastructure	Windows Server, Active Directory
-IT Support	Hardware, Software, Networking Fundamentals
-Emerging Technologies	Artificial Intelligence, AI-assisted Development
+| Area | Technologies |
+|---|---|
+| Software Development | Python, Django, SQLite |
+| Data & Business Intelligence | Power BI, Excel, Python |
+| IT Infrastructure | Windows Server, Active Directory |
+| IT Support | Hardware, Software, Networking Fundamentals |
+| Emerging Technologies | AI-assisted Development |
 
-Featured Project
+## Featured Project
 
-Pousada Manager — In Development
+### Pousada Manager — In Development
 
 A web-based guesthouse management system prototype designed to address real operational needs in a family business.
 
-Technology stack: Python, Django and SQLite.
+**Technology stack:** Python, Django and SQLite.
 
 Developed using AI-assisted workflows, with a focus on practical functionality and business requirements.
 
-Career Interests
+## Career Interests
 
-* IT Infrastructure & Technical Support
-* Data Analytics & Business Intelligence
-* Software Development
-* Artificial Intelligence & Automation
+- IT Infrastructure & Technical Support
+- Data Analytics & Business Intelligence
+- Software Development
+- Artificial Intelligence & Automation
 
-Languages
+## Languages
 
-* Portuguese — Native
-* English — B2
-* Spanish — A2
+- Portuguese — Native
+- English — B2
+- Spanish — A2
 
-Let’s Connect
+## Let's Connect
 
-LinkedIn
+[LinkedIn](https://www.linkedin.com/in/victorfernandescosta/)
