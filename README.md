@@ -1,16 +1,45 @@
-## Hi there 👋
+Hi, I’m Victor Fernandes Costa
 
-<!--
-**Victorfbsb02/Victorfbsb02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science Student | IT Infrastructure | Software Development
 
-Here are some ideas to get you started:
+📍 Brasília, Brazil · Open to international opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m completing my degree in Data Science in December 2026. I’m passionate about technology and developing practical solutions for real business challenges.
+
+My hands-on experience includes technical support and digital operations in a family-owned hospitality business.
+
+Technical Background
+
+Area	Technologies
+Software Development	Python, Django, SQLite
+Data & Business Intelligence	Power BI, Excel, Python
+IT Infrastructure	Windows Server, Active Directory
+IT Support	Hardware, Software, Networking Fundamentals
+Emerging Technologies	Artificial Intelligence, AI-assisted Development
+
+Featured Project
+
+Pousada Manager — In Development
+
+A web-based guesthouse management system prototype designed to address real operational needs in a family business.
+
+Technology stack: Python, Django and SQLite.
+
+Developed using AI-assisted workflows, with a focus on practical functionality and business requirements.
+
+Career Interests
+
+* IT Infrastructure & Technical Support
+* Data Analytics & Business Intelligence
+* Software Development
+* Artificial Intelligence & Automation
+
+Languages
+
+* Portuguese — Native
+* English — B2
+* Spanish — A2
+
+Let’s Connect
+
+LinkedIn
