@@ -18,6 +18,8 @@ I'm currently seeking my first formal opportunity in IT, where I can contribute,
 
 A web-based property management system developed to address real operational challenges in a family-owned hospitality business.
 
+**[View Technical Case Study](https://github.com/Victorfbsb02/Pousada-Manager-Showcase)**
+
 **[🌐 Explore the Live Demo](https://pousada-manager-villa-demo.onrender.com/pousadas/1/)**
 
 [Financial Dashboard](https://pousada-manager-villa-demo.onrender.com/pousadas/1/financeiro/visao/) · [Booking Calendar](https://pousada-manager-villa-demo.onrender.com/pousadas/1/hospedagens/calendario/)
